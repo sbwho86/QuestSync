@@ -3,6 +3,7 @@
 Android 휴대폰 한 대로 여러 Meta Quest의 180° 입체 영상 상영을 준비하고 시작할 수 있습니다. 
 영상은 각 Quest에 저장하고, Wi-Fi로는 상태와 재생 명령을 주고받습니다.
 시연이나 비딩 목적으로 제작하였으며, 불필요한 서버 구성이 없이 간단한 현장 구성을 위해 제작되었습니다
+QuestDrop과 함께 사용하면 더욱 편리합니다
 
 [QuestSync 1.0.1 다운로드](https://github.com/sbwho86/QuestSync/releases/tag/v1.0.1)
 
