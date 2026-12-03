@@ -5,13 +5,15 @@ Android 휴대폰 한 대로 여러 Meta Quest의 180° 입체 영상 상영을 
 시연이나 비딩 목적으로 제작하였으며, 불필요한 서버 구성이 없이 간단한 현장 구성을 위해 제작되었습니다
 QuestDrop과 함께 사용하면 더욱 편리합니다
 
-[QuestSync 1.0.1 다운로드](https://github.com/sbwho86/QuestSync/releases/tag/v1.0.1)
+[QuestSync 1.0.1 다운로드](https://github.com/sbwho86/QuestSync/releases/tag/v1.0.1) · [그림 사용 설명서](manual/)
 
 | 파일 | 설치할 곳 |
 | --- | --- |
 | `QuestSync-Player-1.0.1.apk` | Meta Quest |
 | `QuestSync-Controller-1.0.1.apk` | Android 휴대폰 |
 | `QuestSync-Manual-1.0.1.zip` | 그림 설명서 |
+
+[![QuestSync 휴대폰 연결 안내 예시](manual/05-connect-phone.png)](manual/)
 
 ## 빠른 시작
 
